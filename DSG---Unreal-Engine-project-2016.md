@@ -10,7 +10,4 @@ Añadir el blueprint y asignarle un teamId (1 o 2) para saber quién es el dueñ
 
 ##Inicialización cámara
 
-En el blueprint del level hay que hacer lo siguiente:
-
-![Level initialization](https://drive.google.com/file/d/0B0sE00smSYOkbzVTMEVjYnNBbXc/view?usp=sharing)
-[link](https://drive.google.com/file/d/0B0sE00smSYOkbzVTMEVjYnNBbXc/view?usp=sharing)
+En el blueprint del level hay que añadir: [link](https://drive.google.com/file/d/0B0sE00smSYOkbzVTMEVjYnNBbXc/view?usp=sharing)
